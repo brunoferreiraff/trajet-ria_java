@@ -12,5 +12,9 @@ public class EstrutoraWhile {
 
         }
 
+        for(int cont = 1; cont < 7; cont++){
+            System.out.println("Este é o cont: " + cont);
+        }
+
     }
 }
